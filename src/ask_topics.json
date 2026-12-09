@@ -1,0 +1,118 @@
+{
+  "pages": {
+    "overview": {
+      "topic": "overview",
+      "suggestions": [
+        "Where is cash trapped in working capital across the group, and what should we fix first?",
+        "Which entity has the longest cash conversion cycle, and why?"
+      ]
+    },
+    "ccc": {
+      "topic": "ccc",
+      "suggestions": [
+        "Why does BR01 have a much longer cash conversion cycle than US01?",
+        "Which entities got worse than a year ago, and on which component?"
+      ]
+    },
+    "receivables": {
+      "topic": "receivables",
+      "suggestions": [
+        "Which customers drive our overdue receivables?",
+        "How much is more than 90 days past due, and where?"
+      ]
+    },
+    "collections": {
+      "topic": "collections",
+      "suggestions": [
+        "Which overdue invoices should collectors work first today?",
+        "How much overdue AR has had no collector activity in 30 days?"
+      ]
+    },
+    "disputes": {
+      "topic": "disputes",
+      "suggestions": [
+        "What is driving the dispute backlog in DE01?",
+        "Which disputes are oldest, and how much cash do they block?"
+      ]
+    },
+    "credit": {
+      "topic": "credit",
+      "suggestions": [
+        "Which customers are over their credit limit while their D&B scores deteriorate?",
+        "What should credit do about Ironbridge Mining?"
+      ]
+    },
+    "cash-application": {
+      "topic": "cash-application",
+      "suggestions": [
+        "How much cash is unapplied at month-end, and where?",
+        "Which entities have the lowest auto-match rate?"
+      ]
+    },
+    "payables": {
+      "topic": "payables",
+      "suggestions": [
+        "Why is US01's DPO lower than the rest of the group?",
+        "How much do we owe suppliers in the next 30 days?"
+      ]
+    },
+    "payment-terms": {
+      "topic": "payment-terms",
+      "suggestions": [
+        "Are we paying suppliers early without a discount, and what does it cost?",
+        "Which suppliers are on different terms across our company codes?"
+      ]
+    },
+    "early-payment": {
+      "topic": "early-payment",
+      "suggestions": [
+        "Which cash discounts are we losing, and where?",
+        "How well are supply chain finance and dynamic discounting taken up?"
+      ]
+    },
+    "inventory": {
+      "topic": "inventory",
+      "suggestions": [
+        "Which plants and material groups hold stock above the planning target?",
+        "Why is MX01's DIO so high?"
+      ]
+    },
+    "excess-obsolete": {
+      "topic": "excess-obsolete",
+      "suggestions": [
+        "How much stock is slow-moving or obsolete, and where?",
+        "When did MX01 components and spares start piling up?"
+      ]
+    },
+    "cash": {
+      "topic": "cash",
+      "suggestions": [
+        "Does the bank agree with the books, and what is not booked?",
+        "How accurate is the 13-week receipts forecast by entity?"
+      ]
+    },
+    "cash-release": {
+      "topic": "cash-release",
+      "suggestions": [
+        "Rank the cash-release levers by value and tell me what to fix first.",
+        "How much cash could BR01 release, and how?"
+      ]
+    },
+    "data-sources": {
+      "topic": "sources",
+      "suggestions": [
+        "Which sources feed this app, and what does each one supply?",
+        "What do we lose if SAP_A is read from BDC instead of ECC?"
+      ]
+    }
+  },
+  "askCortexPage": {
+    "topic": "general",
+    "suggestions": [
+      "Where is cash trapped in working capital across the group, and what should we fix first?",
+      "Which customers are over their credit limit while their D&B PAYDEX falls?",
+      "How much are we losing by paying suppliers early and missing cash discounts?",
+      "Which plants hold the most excess stock above the planning target?"
+    ]
+  }
+}
