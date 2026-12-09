@@ -52,7 +52,7 @@
     "payables": {
       "topic": "payables",
       "suggestions": [
-        "Why is US01's DPO lower than the rest of the group?",
+        "Why does US01 pay suppliers before the due date, and what does it cost?",
         "How much do we owe suppliers in the next 30 days?"
       ]
     },

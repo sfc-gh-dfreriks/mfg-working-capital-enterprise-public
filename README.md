@@ -37,11 +37,11 @@ panel; in this snapshot the answers to the suggested questions are pre-generated
 ## What the data shows
 
 - Group cash conversion cycle of 86.5 days on USD 261M of net working capital, with about USD 163M of one-off cash to release.
-- BR01, on ECC without FSCM, has the slowest collections (DSO 87 days).
-- MX01 kept buying components and spares after demand fell (DIO 104 days, the largest excess stock).
+- BR01, on ECC without FSCM, has the slowest collections (DSO 84 days).
+- MX01 kept buying components and spares after demand fell (DIO 102 days, the largest excess stock).
 - US01 pays suppliers before the due date without a discount; eight global suppliers sit on different terms across company codes.
 - DE01 carries a backlog of pricing disputes.
-- Ironbridge Mining is USD 6.3M against a USD 4M credit limit while its PAYDEX falls from 78 to 41.
+- Ironbridge Mining is USD 6.3M against a USD 4M credit limit while its PAYDEX falls from 78 to 45.
 - MX01 and BR01 pay discount invoices at the net due date and lose the discount.
 - BR01's 13-week receipts forecast, built on due dates, is the least accurate and over-forecasts receipts.
 - MX01's bank statement carries a fee and an incoming wire that are not booked in SAP.
