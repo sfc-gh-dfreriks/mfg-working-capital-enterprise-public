@@ -27,7 +27,7 @@ const STYLE: Record<OntologySource, { label: string; cls: string; dot: string; w
     label: "Knowledge graph · instances",
     cls: "bg-emerald-50 text-emerald-800 ring-emerald-300",
     dot: "bg-emerald-500",
-    why: "Instance data: the actual legal entities, customers, vendors and intercompany balances in the ONTOLOGY views. Not part of the governed ontology."
+    why: "Instance data: the actual legal entities, customers, vendors and stocked materials in the ONTOLOGY views. Not part of the governed ontology."
   },
 };
 
