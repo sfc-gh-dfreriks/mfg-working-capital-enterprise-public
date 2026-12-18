@@ -34,6 +34,14 @@ Payables & DPO, Payment Timing & Terms, Early Payment & SCF, Inventory & DIO, Ex
 Opportunities, plus Data Sources, Field Mapping, SAP Metadata, Sources & Lineage (dbt) and Pipeline in 3D. Every page has an Ask Cortex
 panel; in this snapshot the answers to the suggested questions are pre-generated.
 
+## Ontology & scenarios
+
+A governed **Working Capital Enterprise** Business Ontology domain (26 concepts, 4 working capital Actions plus approval) and three
+shocks run on it: customers pay later (DSO), suppliers shorten terms (DPO) and stock builds (DIO), alone or together. Each shows
+the cash tied up per entity and the change in the cash conversion cycle, and a mitigation plan made of governed S/4HANA actions
+(payment terms changes, dunning level raises, payment blocks on early payments, safety stock reductions). This site ships the six
+preset scenarios and a recorded write-back example; building your own scenario and executing it need the live app.
+
 ## What the data shows
 
 - Group cash conversion cycle of 86.5 days on USD 261M of net working capital, with about USD 163M of one-off cash to release.

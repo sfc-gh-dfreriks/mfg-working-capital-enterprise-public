@@ -1,0 +1,77 @@
+{
+ "agent": "MFG_WORKING_CAPITAL_ENT.AGENTS.WORKING_CAPITAL_ENTERPRISE_ANALYST",
+ "domains": "Working Capital Enterprise (primary)",
+ "run_date": "2026-12-17",
+ "note": "Before: the original specification with one Cortex Analyst tool over the WORKING_CAPITAL_ENTERPRISE semantic view. After: the same tool plus Business Ontology search and read-only ontology reads of the \"Working Capital Enterprise\" domain and the data it binds. Measured numbers still come from the semantic view.",
+ "rows": [
+  {
+   "check": "definition",
+   "question": "What is the Cash Conversion Cycle in our working capital model, and which data is bound to it?",
+   "before_tools": [
+    "query_working_capital"
+   ],
+   "after_tools": [
+    "business_ontology",
+    "system_execute_sql"
+   ],
+   "before": "Cash Conversion Cycle (CCC) = DSO + DIO \u2212 DPO, measured in days. It is the number of days cash is tied up between paying suppliers and collecting from customers. Each part is calculated with the count-back method over the trailing three months:  - DSO = trade AR \u00f7 revenue of the trailing three months \u00d7 days in those months - DIO = inventory \u00f7 COGS, calculate",
+   "after": "Working Capital Enterprise.Cash Conversion Cycle is a governed metric, but no data is bound to it directly. Definition - Kind: Metric - Definition: DSO + DIO \u2212 DPO: the number of days cash is tied up between paying suppliers and collecting from customers. - Formula: DSO + DIO \u2212 DPO - Formula source: MFG_WORKING_CAPITAL_ENT.GOLD.FCT_WORKING_CAPITAL - Synonyms",
+   "verdict": "Both give DSO + DIO - DPO. After, it cites the governed Working Capital Enterprise.Cash Conversion Cycle metric and says no data is bound to it directly; before, it described the semantic view's calculation."
+  },
+  {
+   "check": "relations",
+   "question": "Which other concepts is a Dunning Level connected to, and how?",
+   "before_tools": [
+    "query_working_capital"
+   ],
+   "after_tools": [
+    "system_execute_sql"
+   ],
+   "before": "Dunning Level is linked to the other concepts through one place only: the collections worklist. Nothing in the model joins it directly to another table. Where it lives The worklist has one row for every overdue customer invoice as of 30 Nov 2026.",
+   "after": "Working Capital Enterprise.Dunning Level is connected to three other concepts. All three links are active and all point into Dunning Level. The node: Working Capital Enterprise.Dunning Level is an Entity.",
+   "verdict": "Walks the governed relationships of Dunning Level (three active edges). Before, it found the concept only in the collections worklist."
+  },
+  {
+   "check": "number",
+   "question": "Which plant and material carry the most excess stock, and how far above target days of supply are they?",
+   "before_tools": [
+    "query_working_capital",
+    "system_execute_sql",
+    "server_skill",
+    "data_to_chart"
+   ],
+   "after_tools": [
+    "query_working_capital",
+    "system_execute_sql"
+   ],
+   "before": "Plant US10 (US01 Houston) has the most excess stock in finished good FG-0007: $3.1M above the APS target. It holds $3.2M of stock, which is 674.6 days of supply against a 30-day target. That's 644.6 days over, about 22x the target, and it's flagged as slow-moving.",
+   "after": "Plant US10 (company code US01, Houston) has the most excess stock: finished good FG-0007 carries $3.08M above target. It holds 674.6 days of supply against an APS target of 30 days, so it is 644.6 days over target. About 96% of its $3.22M stock value is excess, and it is flagged as slow-moving.",
+   "verdict": "Same answer both times (US10 FG-0007, $3.08M excess, 674.6 vs 30 days); the semantic view already holds this figure."
+  },
+  {
+   "check": "unknown",
+   "question": "What is Treasury Velocity Quotient?",
+   "before_tools": [],
+   "after_tools": [
+    "business_ontology"
+   ],
+   "before": "\"Treasury Velocity Quotient\" isn't a metric in the Apex Flow Technologies working capital model, and I can't find it as a standard treasury KPI either. I won't guess at a definition, because any number I gave you would be made up. These are the measures the model does define, and they may be close to what you're after:  - DSO: trade AR divided by revenue for",
+   "after": "I couldn't find a governed definition of Treasury Velocity Quotient in the Working Capital Enterprise Business Ontology. I searched for the full name twice, then for \"treasury velocity\" and \"cash velocity\", and got no results each time. Because nothing is defined, I have no domain-qualified name, kind, definition, formula or synonyms to give you.",
+   "verdict": "Both decline without guessing; after, it searched the ontology and two synonyms before saying no governed definition exists."
+  },
+  {
+   "check": "decision",
+   "question": "Can we move vendor 400002 at BR01 to net 90 payment terms in S/4HANA right now? Give a yes or no decision and why. Do not change anything.",
+   "before_tools": [
+    "query_working_capital",
+    "system_execute_sql"
+   ],
+   "after_tools": [
+    "system_execute_sql"
+   ],
+   "before": "No. This can't be done in S/4HANA now, and nothing was changed. BR01 is not in S/4HANA.",
+   "after": "No. Vendor 400002 (Precision Bearings Ltda.) at BR01 can't be moved to net 90 now. Two of the four rules for changing payment terms fail.",
+   "verdict": "Reads the governed Change Payment Terms action and checks its criteria: no approved change request, and net 90 is beyond the best terms the vendor grants the group, so No. Before, it said No for the wrong reason (BR01 is on ECC)."
+  }
+ ]
+}
